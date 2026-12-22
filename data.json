@@ -1,0 +1,1855 @@
+{
+ "as_of": "2026-12-22",
+ "thermal_mode": "custom",
+ "totals": {
+  "all": {"dumps": 47, "bios_families": 40},
+  "fan_method": {"dumps": 32, "bios_families": 27},
+  "fan_test": {"dumps": 16, "bios_families": 14},
+  "full_speed": {"dumps": 35, "bios_families": 29},
+  "fan_method_and_fan_test": {"dumps": 16, "bios_families": 14},
+  "fan_method_and_full_speed": {"dumps": 32, "bios_families": 27},
+  "fan_test_and_full_speed": {"dumps": 16, "bios_families": 14},
+  "all_three": {"dumps": 16, "bios_families": 14},
+  "fan_method_and_full_speed_without_fan_test": {"dumps": 16, "bios_families": 13},
+  "none_of_the_three": {"dumps": 12, "bios_families": 11}
+ },
+ "dumps": [
+  {
+   "bios_version": "R3CN44WW",
+   "bios_family": "R3CN",
+   "machine_name": "LOQ 15IRX10",
+   "machine_type": "83JE",
+   "source": "own machine",
+   "source_url": null,
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1100, 1600, 1700, 2100, 2400, 3000, 3300, 3600, 4100]},
+      {"fan": 2, "rpm": [0, 1400, 1700, 2000, 2400, 2700, 3300, 3600, 3900, 4400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [50, 57, 64, 71, 85, 88, 93, 95, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [35, 40, 45, 50, 60, 65, 80, 80, 83, 100]},
+      {"fan": 1, "sensor": 1, "values": [35, 38, 41, 44, 50, 53, 60, 60, 65, 120]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1900, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1900, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1200, 1700, 2200, 2600, 3300, 3800, 4300, 4600, 4700]},
+      {"fan": 2, "rpm": [0, 1500, 2100, 2500, 2900, 3500, 4100, 4600, 4900, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [50, 57, 71, 85, 88, 90, 95, 97, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [35, 40, 50, 60, 64, 72, 75, 75, 97, 100]},
+      {"fan": 1, "sensor": 1, "values": [30, 34, 40, 58, 63, 73, 76, 90, 105, 120]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1900, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1900, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1100, 1700, 2100, 2400, 3000, 3300, 4100, 4400, 5500]},
+      {"fan": 2, "rpm": [0, 1400, 2000, 2400, 2700, 3300, 3600, 4400, 4800, 5700]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [50, 57, 71, 85, 88, 93, 97, 97, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [35, 40, 50, 60, 65, 80, 83, 83, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [35, 38, 44, 50, 53, 60, 65, 65, 105, 120]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1900, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1900, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "LZCN32WW",
+   "bios_family": "LZCN",
+   "machine_name": "LOQ 15IRH8",
+   "machine_type": "82XV",
+   "source": "public dump",
+   "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/LOQ/LOQ%2015IRH8%2082XV/2941E20C751F",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5300]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5300]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1800, 2100, 2200, 2600, 3000, 3300, 3600, 4000, 4800]},
+      {"fan": 2, "rpm": [0, 1800, 2100, 2200, 2600, 3000, 3300, 3600, 4000, 4800]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1700, 1900, 2100, 2400, 2900, 3200, 3500, 3800, 5000]},
+      {"fan": 2, "rpm": [0, 1700, 1900, 2100, 2400, 2900, 3200, 3500, 3800, 5000]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 4,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2200, 2500, 2700, 2900, 3100, 3500, 3900]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2200, 2500, 2700, 2900, 3100, 3500, 3900]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "LYCN50WW",
+   "bios_family": "LYCN",
+   "machine_name": "LOQ 15APH8",
+   "machine_type": "82XT",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/602",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1800, 2100, 2200, 2600, 3000, 3300, 3600, 4200, 4800]},
+      {"fan": 2, "rpm": [0, 1800, 2100, 2200, 2600, 3000, 3300, 3600, 4200, 4800]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 105, 108]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1700, 1900, 2100, 2400, 2900, 3200, 3500, 3800, 5000]},
+      {"fan": 2, "rpm": [0, 1700, 1900, 2100, 2400, 2900, 3200, 3500, 3800, 5000]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 105, 108]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 4,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2200, 2500, 3100, 3500, 3900, 3900, 3900]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2200, 2500, 3100, 3500, 3900, 3900, 3900]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "NZCN28WW",
+   "bios_family": "NZCN",
+   "machine_name": "LOQ",
+   "machine_type": null,
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/352",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5800]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5800]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1800, 2100, 2200, 2600, 3000, 3300, 3600, 4200, 4800]},
+      {"fan": 2, "rpm": [0, 1800, 2100, 2200, 2600, 3000, 3300, 3600, 4200, 4800]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 105, 108]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1700, 1900, 2100, 2400, 2900, 3200, 3500, 3800, 5000]},
+      {"fan": 2, "rpm": [0, 1700, 1900, 2100, 2400, 2900, 3200, 3500, 3800, 5000]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 105, 108]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 4,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2200, 2500, 3100, 3500, 4800, 4800, 4800]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2200, 2500, 3100, 3500, 4800, 4800, 4800]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "NRCN25WW",
+   "bios_family": "NRCN",
+   "machine_name": "Legion Slim 5 16AHP9",
+   "machine_type": "83DH",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/516",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5800]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5800]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1800, 2100, 2200, 2600, 3000, 3300, 3600, 4200, 4800]},
+      {"fan": 2, "rpm": [0, 1800, 2100, 2200, 2600, 3000, 3300, 3600, 4200, 4800]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 105, 108]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1700, 1900, 2100, 2400, 2900, 3200, 3500, 3800, 5000]},
+      {"fan": 2, "rpm": [0, 1700, 1900, 2100, 2400, 2900, 3200, 3500, 3800, 5000]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 105, 108]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 4,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2200, 2500, 3100, 3500, 4800, 4800, 4800]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2200, 2500, 3100, 3500, 4800, 4800, 4800]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "NSCN37WW",
+   "bios_family": "NSCN",
+   "machine_name": "Legion 7 16IRX9",
+   "machine_type": "83FD",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/617",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1700, 1800, 2000, 2400, 2900, 3700, 4200, 4400, 5500]},
+      {"fan": 2, "rpm": [0, 1700, 1800, 2000, 2400, 2900, 3700, 4200, 4400, 5500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 75, 80, 80, 80, 80, 80, 85, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 68, 68, 68, 68, 68, 80, 97, 100]},
+      {"fan": 1, "sensor": 1, "values": [54, 56, 58, 60, 62, 64, 66, 90, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "NMCN28WW",
+   "bios_family": "NMCN",
+   "machine_name": "Legion 5 16IRX9",
+   "machine_type": "83DG",
+   "source": "public dump",
+   "source_url": "https://bugs.launchpad.net/bugs/2125290",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1600, 1800, 2200, 2400, 3000, 3300, 3600, 4500, 5600]},
+      {"fan": 2, "rpm": [0, 1600, 1800, 2200, 2400, 3000, 3300, 3600, 4500, 5600]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "NMCN29WW",
+   "bios_family": "NMCN",
+   "machine_name": "Legion 5 16IRX9",
+   "machine_type": "83DG",
+   "source": "public dump",
+   "source_url": "https://bugs.launchpad.net/bugs/2153967",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1600, 1800, 2200, 2400, 3000, 3300, 3600, 4500, 5600]},
+      {"fan": 2, "rpm": [0, 1600, 1800, 2200, 2400, 3000, 3300, 3600, 4500, 5600]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "R8CN25WW",
+   "bios_family": "R8CN",
+   "machine_name": "LOQ 15AHP10",
+   "machine_type": "83JG",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/650",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1100, 1700, 2100, 2400, 3000, 3600, 4100, 4100, 4500]},
+      {"fan": 2, "rpm": [0, 1400, 2000, 2400, 2700, 3300, 3900, 4400, 4400, 4600]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [70, 93, 93, 93, 93, 93, 93, 95, 105, 108]},
+      {"fan": 2, "sensor": 5, "values": [70, 82, 86, 86, 86, 86, 86, 86, 86, 100]},
+      {"fan": 1, "sensor": 1, "values": [34, 36, 40, 44, 46, 48, 65, 97, 97, 120]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1900, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1900, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1100, 1700, 2100, 2400, 3000, 3600, 4100, 4400, 5500]},
+      {"fan": 2, "rpm": [0, 1400, 2000, 2400, 2700, 3300, 3900, 4400, 4800, 5700]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [70, 93, 93, 93, 93, 93, 93, 95, 105, 108]},
+      {"fan": 2, "sensor": 5, "values": [70, 82, 86, 86, 86, 86, 86, 86, 86, 100]},
+      {"fan": 1, "sensor": 1, "values": [34, 36, 40, 44, 46, 48, 65, 97, 97, 120]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1900, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1900, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "T2CN33WW",
+   "bios_family": "T2CN",
+   "machine_name": "Legion 5 15AHP11",
+   "machine_type": "83Q7",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/504",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1300, 1700, 2100, 2500, 3100, 3400, 3800, 4200, 4600]},
+      {"fan": 2, "rpm": [0, 1600, 2000, 2400, 2800, 3300, 3700, 4000, 4500, 4900]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [70, 93, 93, 93, 93, 93, 93, 95, 105, 108]},
+      {"fan": 2, "sensor": 5, "values": [70, 82, 86, 86, 86, 86, 86, 86, 99, 100]},
+      {"fan": 1, "sensor": 1, "values": [50, 55, 60, 65, 70, 75, 80, 85, 90, 97]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 4600},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 4600}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "M1CN37WW",
+   "bios_family": "M1CN",
+   "machine_name": "Legion Slim 7 16APH8",
+   "machine_type": "82Y4",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/Legion_Slim_7_16APH8",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1800, 1900, 2100, 2400, 2800, 2900, 3600, 4100, 4700]},
+      {"fan": 2, "rpm": [0, 1800, 1900, 2100, 2400, 2800, 2900, 3600, 4100, 4700]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [62, 64, 80, 80, 80, 80, 80, 80, 105, 108]},
+      {"fan": 2, "sensor": 5, "values": [58, 62, 62, 62, 62, 62, 62, 62, 97, 100]},
+      {"fan": 1, "sensor": 1, "values": [53, 63, 70, 70, 70, 72, 78, 90, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "KWCN42WW",
+   "bios_family": "KWCN",
+   "machine_name": "Legion Pro 7 16IRX8H",
+   "machine_type": "82WQ",
+   "source": "public dump",
+   "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/Legion/Legion%20Pro%207%2016IRX8H%2082WQ/AD748CA8B13D",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2300, 2500, 2900, 3400, 3700, 4400, 5400]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2200, 2700, 2900, 3500, 3700, 4600, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 45, 50, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 56, 59, 65, 68, 74, 80]},
+      {"fan": 1, "sensor": 4, "values": [67, 67, 67, 67, 72, 77, 80, 84, 88, 91]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2200, 2600, 2800, 3300, 3500, 4400, 5100]},
+      {"fan": 2, "rpm": [1700, 1800, 2100, 2300, 2600, 2800, 3300, 3600, 4400, 5100]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 45, 50, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [57, 57, 57, 57, 61, 65, 72, 72, 80, 83]},
+      {"fan": 1, "sensor": 4, "values": [59, 59, 59, 62, 65, 65, 75, 77, 85, 92]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2000, 2100, 2500, 2800, 3300, 3500, 4400, 5200]},
+      {"fan": 2, "rpm": [1700, 1800, 2000, 2300, 2500, 2800, 3300, 3600, 4500, 5300]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 45, 50, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [57, 57, 57, 57, 61, 65, 72, 72, 80, 83]},
+      {"fan": 1, "sensor": 4, "values": [59, 59, 59, 62, 65, 65, 75, 77, 84, 88]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 4,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2300, 2500, 2900, 3400, 3700, 4400, 5400]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2200, 2700, 2900, 3500, 3700, 4600, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 45, 50, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 56, 59, 65, 68, 75, 85]},
+      {"fan": 1, "sensor": 4, "values": [67, 67, 67, 67, 72, 77, 80, 84, 88, 91]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "LPCN44WW",
+   "bios_family": "LPCN",
+   "machine_name": "Legion R9000P ARX8",
+   "machine_type": "82WM",
+   "source": "public dump",
+   "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/Legion/Legion%20R9000P%20ARX8%2082WM/FFC488E39502",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2300, 2500, 2900, 3400, 3700, 4400, 5400]},
+      {"fan": 2, "rpm": [1600, 1800, 2100, 2200, 2700, 2900, 3500, 3700, 4600, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [67, 67, 67, 67, 72, 77, 81, 85, 89, 92]},
+      {"fan": 1, "sensor": 1, "values": [40, 45, 50, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [47, 47, 47, 47, 54, 57, 59, 61, 68, 74]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2300, 2500, 2900, 3400, 3700, 4400, 5400]},
+      {"fan": 2, "rpm": [1600, 1800, 2100, 2200, 2700, 2900, 3500, 3700, 4600, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [67, 67, 67, 67, 72, 77, 85, 89, 92, 92]},
+      {"fan": 1, "sensor": 1, "values": [40, 45, 50, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 56, 59, 63, 68, 74, 74]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 1900, 2000, 2100, 2500, 2800, 3300, 3500, 4400, 5100]},
+      {"fan": 2, "rpm": [1700, 1800, 2000, 2300, 2500, 2800, 3300, 3600, 4400, 5100]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [59, 59, 59, 61, 65, 68, 75, 80, 85, 90]},
+      {"fan": 1, "sensor": 1, "values": [40, 45, 50, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 61, 65, 72, 75, 78, 81]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "MACN23WW",
+   "bios_family": "MACN",
+   "machine_name": "Legion Slim 5 14APH8",
+   "machine_type": "82Y5",
+   "source": "public dump",
+   "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/Legion/Legion%20Slim%205%2014APH8%2082Y5/995C3FA83027",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [2100, 2400, 2500, 2900, 3300, 3500, 4200, 4600, 5800, 6400]},
+      {"fan": 2, "rpm": [2200, 2500, 2700, 3000, 3300, 3700, 4500, 4800, 6000, 6400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [67, 67, 67, 67, 72, 76, 80, 83, 88, 92]},
+      {"fan": 1, "sensor": 1, "values": [40, 45, 50, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 56, 59, 63, 68, 74, 74]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N0CN17WW",
+   "bios_family": "N0CN",
+   "machine_name": "Legion Pro 5 16IRX9",
+   "machine_type": "83DF",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/Legion_Pro_5_16IRX9",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2300, 2500, 2900, 3400, 3700, 4400, 5400]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2200, 2700, 2900, 3500, 3700, 4600, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 45, 50, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 56, 59, 65, 68, 75, 85]},
+      {"fan": 1, "sensor": 4, "values": [67, 67, 67, 67, 72, 77, 80, 84, 88, 91]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N0CN35WW",
+   "bios_family": "N0CN",
+   "machine_name": "Legion Pro 5 16IRX9",
+   "machine_type": "83DF",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/497",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2300, 2500, 2900, 3400, 3700, 4400, 5400]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2200, 2700, 2900, 3500, 3700, 4600, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 45, 50, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 56, 59, 65, 68, 75, 85]},
+      {"fan": 1, "sensor": 4, "values": [67, 67, 67, 67, 72, 77, 80, 84, 88, 91]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N2CN28WW",
+   "bios_family": "N2CN",
+   "machine_name": "Legion Pro 7 16IRX9H",
+   "machine_type": "83DE",
+   "source": "public dump",
+   "source_url": "https://bugs.launchpad.net/bugs/2191382",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2200, 2600, 2800, 3300, 3500, 4400, 5100]},
+      {"fan": 2, "rpm": [1700, 1800, 2100, 2300, 2600, 2800, 3300, 3600, 4400, 5100]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 43, 46, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [58, 58, 58, 58, 61, 65, 72, 72, 80, 83]},
+      {"fan": 1, "sensor": 4, "values": [61, 61, 61, 61, 61, 65, 75, 77, 85, 92]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N2CN32WW",
+   "bios_family": "N2CN",
+   "machine_name": "Legion Pro 7 16IRX9H",
+   "machine_type": "83DE",
+   "source": "public dump",
+   "source_url": "https://bugs.launchpad.net/bugs/2185290",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2200, 2600, 2800, 3300, 3500, 4400, 5100]},
+      {"fan": 2, "rpm": [1700, 1800, 2100, 2300, 2600, 2800, 3300, 3600, 4400, 5100]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 43, 46, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [58, 58, 58, 58, 61, 65, 72, 72, 80, 83]},
+      {"fan": 1, "sensor": 4, "values": [61, 61, 61, 61, 61, 65, 75, 77, 85, 92]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "NXCN19WW",
+   "bios_family": "NXCN",
+   "machine_name": "Legion 9 16IRX9",
+   "machine_type": "83G0",
+   "source": "public dump",
+   "source_url": "https://bugs.launchpad.net/bugs/2079985",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1900, 2000, 2400, 2600, 2900, 3400, 3600, 4000, 4500, 5400]},
+      {"fan": 2, "rpm": [1800, 2000, 2200, 2500, 2900, 3400, 3700, 4100, 4500, 5400]},
+      {"fan": 3, "rpm": [0, 3000, 2500, 2900, 0, 3600, 3800, 4100, 5200, 9000]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [52, 55, 58, 61, 65, 72, 76, 80, 84, 86]},
+      {"fan": 1, "sensor": 1, "values": [46, 49, 127, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [55, 58, 62, 64, 67, 73, 75, 78, 81, 83]},
+      {"fan": 3, "sensor": 5, "values": [55, 58, 62, 64, 67, 73, 75, 78, 81, 83]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "Q6CN26WW",
+   "bios_family": "Q6CN",
+   "machine_name": "Legion Pro 5 16IAX10H",
+   "machine_type": "83LU",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/337",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 2000, 2100, 2400, 2600, 2900, 3400, 3900, 4800, 5300]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2100, 2500, 2900, 3500, 3900, 4900, 5300]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 1, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5300},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5300}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2400, 2400, 3200, 3400, 3800, 4300, 5100]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2100, 2600, 3200, 3400, 3800, 4300, 5100]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [37, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 53, 53, 56, 59, 65, 77]},
+      {"fan": 1, "sensor": 4, "values": [65, 65, 65, 65, 65, 68, 71, 75, 80, 90]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5300},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5300}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2400, 2400, 3200, 3400, 3800, 4300, 5100]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2100, 2600, 3200, 3400, 3800, 4300, 5100]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [37, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 53, 53, 56, 59, 65, 77]},
+      {"fan": 1, "sensor": 4, "values": [65, 65, 65, 65, 65, 68, 71, 75, 80, 90]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5300},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5300}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 4,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 2000, 2100, 2400, 2600, 2900, 3400, 3900, 4800, 5300]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2100, 2500, 2900, 3500, 3900, 4900, 5300]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 1, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5300},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5300}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "Q6CN78WW",
+   "bios_family": "Q6CN",
+   "machine_name": "Legion Pro 5 16IAX10",
+   "machine_type": "83F3",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/471",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 2000, 2100, 2400, 2600, 2900, 3400, 3900, 4800, 5300]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2100, 2500, 2900, 3500, 3900, 4900, 5300]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 1, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5300},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5300}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2400, 2400, 3200, 3400, 3800, 4300, 5100]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2100, 2600, 3200, 3400, 3800, 4300, 5100]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [37, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 53, 53, 56, 59, 65, 77]},
+      {"fan": 1, "sensor": 4, "values": [65, 65, 65, 65, 65, 68, 71, 75, 80, 90]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5300},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5300}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2400, 2400, 3200, 3400, 3800, 4300, 5100]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2100, 2600, 3200, 3400, 3800, 4300, 5100]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [37, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 53, 53, 56, 59, 65, 77]},
+      {"fan": 1, "sensor": 4, "values": [65, 65, 65, 65, 65, 68, 71, 75, 80, 90]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5300},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5300}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 4,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 2000, 2100, 2400, 2600, 2900, 3400, 3900, 4800, 5300]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2100, 2500, 2900, 3500, 3900, 4900, 5300]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 1, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5300},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5300}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": null,
+   "bios_family": "Q7CN",
+   "machine_name": "Legion Pro 7 16IAX10H",
+   "machine_type": "83F5",
+   "source": "public dump",
+   "source_url": "https://github.com/sergiomelas/lenovo-linux-drivers/issues/16",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1600, 1800, 1900, 2200, 2400, 2800, 3300, 3700, 4400, 5200]},
+      {"fan": 2, "rpm": [1700, 1800, 1900, 2100, 2400, 2700, 3400, 3800, 4500, 5400]},
+      {"fan": 4, "rpm": [2300, 2500, 2700, 2900, 3200, 3600, 4500, 5000, 5500, 6500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 4, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1600, "max_rpm": 5200},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5400},
+      {"fan": 4, "min_rpm": 2300, "max_rpm": 6500}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1600, 1900, 2000, 2200, 2400, 2800, 3400, 3800, 4100, 5100]},
+      {"fan": 2, "rpm": [1600, 1800, 2000, 2200, 2400, 2800, 3300, 3700, 4000, 5100]},
+      {"fan": 4, "rpm": [1600, 2000, 2200, 2500, 3000, 3800, 5000, 5500, 6000, 6500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 4, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1600, "max_rpm": 5100},
+      {"fan": 2, "min_rpm": 1600, "max_rpm": 5100},
+      {"fan": 4, "min_rpm": 1600, "max_rpm": 6500}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [1600, 1800, 1900, 2200, 2400, 2800, 3300, 3700, 4400, 5200]},
+      {"fan": 2, "rpm": [1700, 1800, 1900, 2100, 2400, 2700, 3400, 3800, 4500, 5400]},
+      {"fan": 4, "rpm": [2300, 2500, 2700, 2900, 3200, 3600, 4500, 5000, 5500, 6500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 4, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1600, "max_rpm": 5100},
+      {"fan": 2, "min_rpm": 1600, "max_rpm": 5100},
+      {"fan": 4, "min_rpm": 1600, "max_rpm": 6500}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    }
+   ]
+  },
+  {
+   "bios_version": "QNCN35WW",
+   "bios_family": "QNCN",
+   "machine_name": "Legion 5 15IRX10",
+   "machine_type": "83LY",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/477",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 43, 46, 54, 61, 65, 69, 74, 79, 83]},
+      {"fan": 2, "sensor": 5, "values": [63, 63, 63, 63, 65, 66, 66, 70, 72, 76]},
+      {"fan": 1, "sensor": 4, "values": [46, 49, 53, 58, 64, 69, 72, 78, 83, 87]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 43, 46, 54, 61, 65, 69, 74, 79, 83]},
+      {"fan": 2, "sensor": 5, "values": [63, 63, 63, 63, 65, 66, 66, 70, 72, 76]},
+      {"fan": 1, "sensor": 4, "values": [46, 49, 53, 58, 64, 69, 72, 78, 83, 87]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 4600},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 4600}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "QNCN38WW",
+   "bios_family": "QNCN",
+   "machine_name": "Legion 5 15IRX10",
+   "machine_type": "83LY",
+   "source": "public dump",
+   "source_url": "https://gist.github.com/TanelLaas/d4b5ea036e730009a6770545ae1ab47e",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 43, 46, 54, 61, 65, 69, 74, 79, 83]},
+      {"fan": 2, "sensor": 5, "values": [63, 63, 63, 63, 65, 66, 66, 70, 72, 76]},
+      {"fan": 1, "sensor": 4, "values": [46, 49, 53, 58, 64, 69, 72, 78, 83, 87]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 43, 46, 54, 61, 65, 69, 74, 79, 83]},
+      {"fan": 2, "sensor": 5, "values": [63, 63, 63, 63, 65, 66, 66, 70, 72, 76]},
+      {"fan": 1, "sensor": 4, "values": [46, 49, 53, 58, 64, 69, 72, 78, 83, 87]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 4600},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 4600}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "RECN20WW",
+   "bios_family": "RECN",
+   "machine_name": "Legion R9000P AFR10",
+   "machine_type": "83F6",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/405",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2400, 2400, 2800, 3200, 3600, 4300, 5100]},
+      {"fan": 2, "rpm": [1700, 1900, 2000, 2100, 2600, 2800, 3200, 3600, 4300, 5100]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 1, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5300},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5300}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1600, 1900, 2000, 2200, 2400, 2800, 3400, 3800, 4100, 5100]},
+      {"fan": 2, "rpm": [1600, 1800, 2000, 2200, 2400, 2800, 3300, 3700, 4000, 5100]},
+      {"fan": 4, "rpm": [1600, 2000, 2200, 2500, 3000, 3800, 5000, 5500, 6000, 6500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 4, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1600, "max_rpm": 5100},
+      {"fan": 2, "min_rpm": 1600, "max_rpm": 5100},
+      {"fan": 4, "min_rpm": 1600, "max_rpm": 6500}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [1600, 1900, 2000, 2200, 2400, 2800, 3400, 3800, 4100, 5100]},
+      {"fan": 2, "rpm": [1600, 1800, 2000, 2200, 2400, 2800, 3300, 3700, 4000, 5100]},
+      {"fan": 4, "rpm": [1600, 2000, 2200, 2500, 3000, 3800, 5000, 5500, 6000, 6500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 4, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1600, "max_rpm": 5100},
+      {"fan": 2, "min_rpm": 1600, "max_rpm": 5100},
+      {"fan": 4, "min_rpm": 1600, "max_rpm": 6500}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "RGCN27WW",
+   "bios_family": "RGCN",
+   "machine_name": "Legion 5 15AHP10",
+   "machine_type": "83M0",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/373",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [36, 39, 42, 45, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [56, 56, 56, 56, 56, 60, 64, 69, 74, 78]},
+      {"fan": 1, "sensor": 4, "values": [60, 60, 60, 60, 64, 67, 70, 78, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [36, 39, 42, 45, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [56, 56, 56, 56, 56, 60, 69, 74, 78, 82]},
+      {"fan": 1, "sensor": 4, "values": [60, 60, 60, 60, 64, 67, 78, 83, 86, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [36, 39, 42, 45, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [56, 56, 56, 56, 56, 60, 69, 74, 78, 82]},
+      {"fan": 1, "sensor": 4, "values": [60, 60, 60, 60, 64, 67, 78, 83, 86, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 4383},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 4383}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 4,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [36, 39, 42, 45, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [56, 56, 56, 56, 56, 60, 64, 69, 74, 78]},
+      {"fan": 1, "sensor": 4, "values": [60, 60, 60, 60, 64, 67, 70, 78, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 4383},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 4383}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "RYCN28WW",
+   "bios_family": "RYCN",
+   "machine_name": "Legion 5 15AKP10",
+   "machine_type": "83F1",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/416",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [35, 39, 44, 48, 54, 60, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 56, 59, 64, 64, 67, 67, 77, 82, 83]},
+      {"fan": 1, "sensor": 4, "values": [64, 66, 68, 70, 72, 76, 78, 78, 85, 85]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4300, 4600]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4300, 4600]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [39, 41, 43, 45, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [57, 57, 57, 57, 57, 59, 61, 66, 73, 79]},
+      {"fan": 1, "sensor": 4, "values": [58, 58, 58, 63, 68, 74, 76, 78, 81, 85]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 4600},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 4600}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "S2CN15WW",
+   "bios_family": "S2CN",
+   "machine_name": "Legion 5 15IAX10",
+   "machine_type": "83F0",
+   "source": "public dump",
+   "source_url": "https://bugs.launchpad.net/bugs/2126831",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3500, 4000, 4900, 5400]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 43, 46, 54, 61, 65, 69, 74, 79, 83]},
+      {"fan": 2, "sensor": 5, "values": [63, 63, 63, 63, 65, 66, 66, 70, 72, 76]},
+      {"fan": 1, "sensor": 4, "values": [46, 49, 53, 58, 64, 69, 72, 78, 83, 87]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 5400},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 5400}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 43, 46, 54, 61, 65, 69, 74, 79, 83]},
+      {"fan": 2, "sensor": 5, "values": [63, 63, 63, 63, 65, 66, 66, 70, 72, 76]},
+      {"fan": 1, "sensor": 4, "values": [46, 49, 53, 58, 64, 69, 72, 78, 83, 87]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 4600},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 4600}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]},
+      {"fan": 2, "rpm": [1800, 2000, 2100, 2300, 2500, 3000, 3300, 3500, 4000, 4600]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [40, 43, 46, 54, 61, 65, 69, 74, 79, 83]},
+      {"fan": 2, "sensor": 5, "values": [63, 63, 63, 63, 65, 66, 66, 70, 72, 76]},
+      {"fan": 1, "sensor": 4, "values": [46, 49, 53, 58, 64, 69, 72, 78, 83, 87]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1800, "max_rpm": 4600},
+      {"fan": 2, "min_rpm": 1800, "max_rpm": 4600}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "S9CN19WW",
+   "bios_family": "S9CN",
+   "machine_name": "Legion Y7000P IRX10",
+   "machine_type": "83NN",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/506",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1900, 2100, 2400, 2400, 3200, 3400, 3800, 4300, 5100]},
+      {"fan": 2, "rpm": [1700, 1900, 2100, 2100, 2600, 3200, 3400, 3800, 4300, 5100]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [37, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [53, 53, 53, 53, 53, 53, 56, 59, 65, 77]},
+      {"fan": 1, "sensor": 4, "values": [65, 65, 65, 65, 65, 68, 71, 75, 80, 90]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5300},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5300}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "SMCN19WW",
+   "bios_family": "SMCN",
+   "machine_name": "Legion Pro 7 16AFR10H",
+   "machine_type": "83RU",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/624",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1800, 1900, 2200, 2400, 2800, 3300, 3700, 4000, 5200]},
+      {"fan": 2, "rpm": [1700, 1800, 1900, 2100, 2400, 2700, 3400, 3800, 4200, 5400]},
+      {"fan": 4, "rpm": [1500, 2500, 2700, 2900, 3200, 3600, 4500, 5000, 5500, 6500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 4, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5200},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5400},
+      {"fan": 4, "min_rpm": 1500, "max_rpm": 6500}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1800, 1900, 2200, 2400, 2800, 3300, 3700, 4400, 5200]},
+      {"fan": 2, "rpm": [1700, 1800, 1900, 2100, 2400, 2700, 3400, 3800, 4500, 5400]},
+      {"fan": 4, "rpm": [1500, 2500, 2700, 2900, 3200, 3600, 4500, 5000, 5500, 6500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 4, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5200},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5400},
+      {"fan": 4, "min_rpm": 1500, "max_rpm": 6500}
+     ],
+     "capability_data_00_fans": [1, 2, 4]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1800, 1900, 2200, 2400, 2800, 3300, 3700, 4000, 5200]},
+      {"fan": 2, "rpm": [1700, 1800, 1900, 2100, 2400, 2700, 3400, 3800, 4200, 5400]},
+      {"fan": 4, "rpm": [1500, 2500, 2700, 2900, 3200, 3600, 4500, 5000, 5500, 6500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 4, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5200},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5400},
+      {"fan": 4, "min_rpm": 1500, "max_rpm": 6500}
+     ],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 4,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 1800, 1900, 2200, 2400, 2800, 3300, 3700, 4400, 5200]},
+      {"fan": 2, "rpm": [1700, 1800, 1900, 2100, 2400, 2700, 3400, 3800, 4500, 5400]},
+      {"fan": 4, "rpm": [1500, 2500, 2700, 2900, 3200, 3600, 4500, 5000, 5500, 6500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [38, 41, 44, 47, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [54, 54, 54, 54, 57, 61, 64, 67, 72, 77]},
+      {"fan": 4, "sensor": 4, "values": [65, 65, 65, 65, 68, 71, 75, 79, 84, 89]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5200},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5400},
+      {"fan": 4, "min_rpm": 1500, "max_rpm": 6500}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "SUCN15WW",
+   "bios_family": "SUCN",
+   "machine_name": "LOQ 15ARP10E",
+   "machine_type": "83S0",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/666",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [2000, 2100, 2300, 2500, 2900, 3300, 3900, 4300, 4600, 5000]},
+      {"fan": 2, "rpm": [2000, 2100, 2300, 2500, 2900, 3300, 3900, 4300, 4600, 5000]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [43, 45, 47, 49, 51, 53, 55, 57, 59, 61]},
+      {"fan": 2, "sensor": 5, "values": [51, 53, 55, 57, 59, 61, 63, 65, 67, 69]},
+      {"fan": 1, "sensor": 4, "values": [56, 56, 56, 56, 56, 58, 60, 62, 64, 66]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 2000, "max_rpm": 5200},
+      {"fan": 2, "min_rpm": 2000, "max_rpm": 5200}
+     ],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "UACN23WW",
+   "bios_family": "UACN",
+   "machine_name": "Legion 7 15ASH11",
+   "machine_type": "83V9",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/657",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "yes",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1900, 2100, 2300, 2500, 2900, 3200, 3900, 4900, 5500, 6500]},
+      {"fan": 2, "rpm": [1900, 2100, 2400, 2600, 2800, 3200, 3900, 4900, 5500, 6500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [35, 39, 44, 48, 54, 60, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 1, "values": [35, 39, 44, 48, 54, 60, 127, 127, 127, 127]},
+      {"fan": 1, "sensor": 4, "values": [52, 54, 56, 58, 60, 62, 68, 70, 72, 74]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5700},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5700}
+     ],
+     "capability_data_00_fans": [1]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [1700, 2000, 2100, 2300, 2500, 3000, 3400, 3800, 4400, 5500]},
+      {"fan": 2, "rpm": [1700, 1900, 2000, 2200, 2500, 2900, 3500, 3800, 4300, 5500]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 1, "values": [37, 40, 43, 127, 127, 127, 127, 127, 127, 127]},
+      {"fan": 2, "sensor": 5, "values": [50, 50, 50, 50, 54, 57, 60, 63, 67, 71]},
+      {"fan": 1, "sensor": 4, "values": [58, 58, 58, 58, 61, 64, 68, 71, 76, 81]}
+     ],
+     "fan_test_limits": [
+      {"fan": 1, "min_rpm": 1700, "max_rpm": 5700},
+      {"fan": 2, "min_rpm": 1700, "max_rpm": 5700}
+     ],
+     "capability_data_00_fans": [1]
+    }
+   ]
+  },
+  {
+   "bios_version": "N3CN39WW",
+   "bios_family": "N3CN",
+   "machine_name": "Legion Go",
+   "machine_type": "83E1",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN39WW",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "QCCN16WW",
+   "bios_family": "QCCN",
+   "machine_name": "Legion Go S",
+   "machine_type": "83L3",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go_s/acpi/QCCN16WW",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": []
+  },
+  {
+   "bios_version": "QCCN17WW",
+   "bios_family": "QCCN",
+   "machine_name": "Legion Go S",
+   "machine_type": "83L3",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go_s/acpi/QCCN17WW-query-rename",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": []
+  },
+  {
+   "bios_version": "K1CN31WW",
+   "bios_family": "K1CN",
+   "machine_name": "Legion 7 16IAX7",
+   "machine_type": "82TD",
+   "source": "public dump",
+   "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/Legion/Legion%207%2016IAX7%2082TD/23401686E604",
+   "fan_method": "no",
+   "fan_method_reason": "the Fan Method GUID exists, but the firmware has no Fan_Get_Table behind it",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": null,
+   "bios_family": null,
+   "machine_name": "Legion Y9000X IAH7",
+   "machine_type": "82TF",
+   "source": "public dump",
+   "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/Legion/Legion%20Y9000X%20IAH7%2082TF/CB118A4005F6",
+   "fan_method": "no",
+   "fan_method_reason": "the Fan Method GUID exists, but the firmware has no Fan_Get_Table behind it",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": "HHCN30WW",
+   "bios_family": "HHCN",
+   "machine_name": "Legion 5 Pro 16ACH6",
+   "machine_type": "82JS",
+   "source": "public dump",
+   "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/Legion/Legion%205%20Pro%2016ACH6%2082JS/8787B3AED23E",
+   "fan_method": "no",
+   "fan_method_reason": "the Fan Method GUID exists, but the firmware has no Fan_Get_Table behind it",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": "HHCN30WW",
+   "bios_family": "HHCN",
+   "machine_name": "Legion R70002021",
+   "machine_type": "82JW",
+   "source": "public dump",
+   "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/Legion/Legion%20R70002021%2082JW/7814226F05DA",
+   "fan_method": "no",
+   "fan_method_reason": "the Fan Method GUID exists, but the firmware has no Fan_Get_Table behind it",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": null,
+   "bios_family": null,
+   "machine_name": "Legion S7 15ACH6",
+   "machine_type": "82K8",
+   "source": "public dump",
+   "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/Legion/Legion%20S7%2015ACH6%2082K8/C2B7CE808E14",
+   "fan_method": "no",
+   "fan_method_reason": "the Fan Method GUID exists, but the firmware has no Fan_Get_Table behind it",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": "H1CN47WW",
+   "bios_family": "H1CN",
+   "machine_name": "Legion 5 Pro 16ITH6",
+   "machine_type": "82JF",
+   "source": "public dump",
+   "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/Legion/Legion%205%20Pro%2016ITH6%2082JF/9179CF956DB9",
+   "fan_method": "no",
+   "fan_method_reason": "the Fan Method GUID exists, but the firmware has no Fan_Get_Table behind it",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": "GKCN60WW",
+   "bios_family": "GKCN",
+   "machine_name": "Legion 5 15ACH6H",
+   "machine_type": null,
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/Legion_5_15ACH6H",
+   "fan_method": "no",
+   "fan_method_reason": "the Fan Method GUID exists, but the firmware has no Fan_Get_Table behind it",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": null,
+   "bios_family": "K9CN",
+   "machine_name": "Legion 7 16ARHA7",
+   "machine_type": "82UH",
+   "source": "public dump",
+   "source_url": "https://github.com/johnfanv2/LenovoLegionLinux/issues/23",
+   "fan_method": "no",
+   "fan_method_reason": "the Fan Method GUID exists, but the firmware has no Fan_Get_Table behind it",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": "HMCN33WW",
+   "bios_family": "HMCN",
+   "machine_name": "Yoga Slim 7 ProX 14IAH7",
+   "machine_type": "82TK",
+   "source": "public dump",
+   "source_url": "https://github.com/linuxhw/ACPI/tree/master/Notebook/Lenovo",
+   "fan_method": "no",
+   "fan_method_reason": "the Fan Method GUID exists, but the firmware has no Fan_Get_Table behind it",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": "JVCN30WW",
+   "bios_family": "JVCN",
+   "machine_name": "Slim 7 ProX 14ARH7",
+   "machine_type": "82V2",
+   "source": "public dump",
+   "source_url": "https://github.com/linuxhw/ACPI/tree/master/Notebook/Lenovo",
+   "fan_method": "no",
+   "fan_method_reason": "the Fan Method GUID exists, but the firmware has no Fan_Get_Table behind it",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": "EGCN41WW",
+   "bios_family": "EGCN",
+   "machine_name": "IdeaPad Gaming 3 15IMH05",
+   "machine_type": "81Y4",
+   "source": "public dump",
+   "source_url": "https://github.com/linuxhw/ACPI/tree/master/Notebook/Lenovo",
+   "fan_method": "no",
+   "fan_method_reason": "the firmware has no Fan Method GUID",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  },
+  {
+   "bios_version": null,
+   "bios_family": null,
+   "machine_name": "Yoga Slim 7 14APU8",
+   "machine_type": "83AA",
+   "source": "public dump",
+   "source_url": "https://github.com/linuxhw/ACPI/tree/master/Notebook/Lenovo",
+   "fan_method": "no",
+   "fan_method_reason": "the firmware has no Fan Method GUID",
+   "fan_test": "no",
+   "full_speed": "no",
+   "tables": []
+  }
+ ]
+}
