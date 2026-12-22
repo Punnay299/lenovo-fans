@@ -1,0 +1,34 @@
+name: Add a machine
+description: Submit ACPI tables (DSDT and SSDT only) for a Lenovo laptop or handheld
+title: "Add machine: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not upload a full acpidump, because its MSDM table can hold your Windows key.**
+
+        Attach only the DSDT and SSDT tables (for example, as a zip/tar archive or separate files).
+
+  - type: input
+    id: machine-name
+    attributes:
+      label: Machine name
+      description: Full model name and four-character machine type if known (e.g. LOQ 15IRX10 83JE).
+    validations:
+      required: true
+
+  - type: input
+    id: bios-version
+    attributes:
+      label: BIOS version
+      description: As reported by DMI or BIOS setup (e.g. R3CN44WW).
+    validations:
+      required: true
+
+  - type: textarea
+    id: dsdt-ssdt
+    attributes:
+      label: DSDT and SSDT files
+      description: Attach only the DSDT and SSDT tables here (drag and drop or link). Do not upload a full acpidump or MSDM table.
+    validations:
+      required: true

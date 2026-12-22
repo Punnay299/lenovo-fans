@@ -513,8 +513,15 @@ def main():
         True,
     )
     same(
-        "CC BY-NC 4.0 and MIT licence links present",
-        'href="LICENSE"' in raw_html and 'href="LICENSE-MIT"' in raw_html,
+        "local data file links present",
+        'href="data.json"' in raw_html and 'href="fan-tables.txt"' in raw_html,
+        True,
+    )
+    same(
+        "GitHub blob links for FIELDS.md, LICENSE and LICENSE-MIT present",
+        'href="https://github.com/Punnay299/lenovo-fans/blob/main/FIELDS.md"' in raw_html
+        and 'href="https://github.com/Punnay299/lenovo-fans/blob/main/LICENSE"' in raw_html
+        and 'href="https://github.com/Punnay299/lenovo-fans/blob/main/LICENSE-MIT"' in raw_html,
         True,
     )
     same(
