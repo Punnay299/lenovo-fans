@@ -1,6 +1,6 @@
 # Lenovo fan tables from ACPI dumps: the fields of data.json
 
-47 dumps of the ACPI tables of Lenovo laptops and handhelds. Every value was read from the disassembled firmware text by a script. Nothing was measured on a machine,
+48 dumps of the ACPI tables of Lenovo laptops and handhelds. Every value was read from the disassembled firmware text by a script. Nothing was measured on a machine,
 except that one dump was taken on the author's own. What the embedded controller does with a table is not visible in ACPI.
 
 `null` means "not known", or, for `source_url`, that there is no public copy. An empty list means that the firmware has none.
@@ -13,7 +13,7 @@ except that one dump was taken on the author's own. What the embedded controller
 - `bios_version`: as stated by the dump or its source.
 - `bios_family`: the first four letters of the BIOS version. Dumps of one family can be from different versions or machines.
 - `machine_name`, `machine_type`: the model and its four-character type, as the source gives them.
-- `source`: "public dump" or "own machine". `source_url`: the page or file the dump came from. For four dumps from linuxhw/ACPI it is only the folder.
+- `source`: "public dump", "own machine" or "sent by its owner". `source_url`: the page or file the dump came from. For four dumps from linuxhw/ACPI it is only the folder.
 - `fan_method`: "yes" if both are true:
   1. the WMI method Fan_Get_Table (method 5 of LENOVO_FAN_METHOD) returns a table of levels, one for each point;
   2. the WMI data block LENOVO_FAN_TABLE_DATA has valid rows for the custom mode, which give the speed of each level.

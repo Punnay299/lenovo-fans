@@ -1,16 +1,16 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-25",
  "thermal_mode": "custom",
  "totals": {
-  "all": {"dumps": 47, "bios_families": 40},
-  "fan_method": {"dumps": 32, "bios_families": 27},
+  "all": {"dumps": 48, "bios_families": 40},
+  "fan_method": {"dumps": 33, "bios_families": 27},
   "fan_test": {"dumps": 16, "bios_families": 14},
-  "full_speed": {"dumps": 35, "bios_families": 29},
+  "full_speed": {"dumps": 36, "bios_families": 29},
   "fan_method_and_fan_test": {"dumps": 16, "bios_families": 14},
-  "fan_method_and_full_speed": {"dumps": 32, "bios_families": 27},
+  "fan_method_and_full_speed": {"dumps": 33, "bios_families": 27},
   "fan_test_and_full_speed": {"dumps": 16, "bios_families": 14},
   "all_three": {"dumps": 16, "bios_families": 14},
-  "fan_method_and_full_speed_without_fan_test": {"dumps": 16, "bios_families": 13},
+  "fan_method_and_full_speed_without_fan_test": {"dumps": 17, "bios_families": 13},
   "none_of_the_three": {"dumps": 12, "bios_families": 11}
  },
  "dumps": [
@@ -86,6 +86,76 @@
    "machine_type": "82XV",
    "source": "public dump",
    "source_url": "https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/LOQ/LOQ%2015IRH8%2082XV/2941E20C751F",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5300]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5300]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 2,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1800, 2100, 2200, 2600, 3000, 3300, 3600, 4000, 4800]},
+      {"fan": 2, "rpm": [0, 1800, 2100, 2200, 2600, 3000, 3300, 3600, 4000, 4800]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 3,
+     "speeds": [
+      {"fan": 1, "rpm": [0, 1700, 1900, 2100, 2400, 2900, 3200, 3500, 3800, 5000]},
+      {"fan": 2, "rpm": [0, 1700, 1900, 2100, 2400, 2900, 3200, 3500, 3800, 5000]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [48, 55, 55, 60, 65, 83, 85, 94, 99, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 55, 55, 60, 65, 83, 85, 87, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [45, 52, 52, 59, 65, 75, 80, 105, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    },
+    {
+     "table": 4,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2200, 2500, 2700, 2900, 3100, 3500, 3900]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2200, 2500, 2700, 2900, 3100, 3500, 3900]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "LZCN45WW",
+   "bios_family": "LZCN",
+   "machine_name": "LOQ 16IRH8",
+   "machine_type": "82XW",
+   "source": "sent by its owner",
+   "source_url": null,
    "fan_method": "yes",
    "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
    "fan_test": "no",

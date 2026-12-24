@@ -380,7 +380,7 @@ footer {
 <main>
 <header>
 <h1>Lenovo laptop fan tables</h1>
-<p>Fan tables for the custom thermal mode (0xFF) from ACPI dumps of Lenovo laptops and handhelds, as of 2026-12-22. Every value was read from disassembled firmware text by a script; nothing was measured on a machine, except that one dump was taken on the author's own. This data is not from Lenovo and covers only the dumps that could be found.</p>
+<p>Fan tables for the custom thermal mode (0xFF) from ACPI dumps of Lenovo laptops and handhelds, as of 2026-12-25. Every value was read from disassembled firmware text by a script; nothing was measured on a machine, except that one dump was taken on the author's own. This data is not from Lenovo and covers only the dumps that could be found.</p>
 <p class="notice">These tables are for reference. Do not write values to the firmware based on this page: wrong values can stop the fans.</p>
 </header>
 
@@ -393,15 +393,15 @@ footer {
 <tr><th scope="col">Combination</th><th scope="col" class="num">Dumps</th><th scope="col" class="num">BIOS families</th></tr>
 </thead>
 <tbody>
-<tr data-total-key="all"><th scope="row">All dumps</th><td class="num">47</td><td class="num">40</td></tr>
-<tr data-total-key="fan_method"><th scope="row">Fan Method</th><td class="num">32</td><td class="num">27</td></tr>
+<tr data-total-key="all"><th scope="row">All dumps</th><td class="num">48</td><td class="num">40</td></tr>
+<tr data-total-key="fan_method"><th scope="row">Fan Method</th><td class="num">33</td><td class="num">27</td></tr>
 <tr data-total-key="fan_test"><th scope="row">Fan Test</th><td class="num">16</td><td class="num">14</td></tr>
-<tr data-total-key="full_speed"><th scope="row">Full Speed</th><td class="num">35</td><td class="num">29</td></tr>
+<tr data-total-key="full_speed"><th scope="row">Full Speed</th><td class="num">36</td><td class="num">29</td></tr>
 <tr data-total-key="fan_method_and_fan_test"><th scope="row">Fan Method and Fan Test</th><td class="num">16</td><td class="num">14</td></tr>
-<tr data-total-key="fan_method_and_full_speed"><th scope="row">Fan Method and Full Speed</th><td class="num">32</td><td class="num">27</td></tr>
+<tr data-total-key="fan_method_and_full_speed"><th scope="row">Fan Method and Full Speed</th><td class="num">33</td><td class="num">27</td></tr>
 <tr data-total-key="fan_test_and_full_speed"><th scope="row">Fan Test and Full Speed</th><td class="num">16</td><td class="num">14</td></tr>
 <tr data-total-key="all_three"><th scope="row">All three</th><td class="num">16</td><td class="num">14</td></tr>
-<tr data-total-key="fan_method_and_full_speed_without_fan_test"><th scope="row">Fan Method and Full Speed, without Fan Test</th><td class="num">16</td><td class="num">13</td></tr>
+<tr data-total-key="fan_method_and_full_speed_without_fan_test"><th scope="row">Fan Method and Full Speed, without Fan Test</th><td class="num">17</td><td class="num">13</td></tr>
 <tr data-total-key="none_of_the_three"><th scope="row">None of the three</th><td class="num">12</td><td class="num">11</td></tr>
 </tbody>
 </table>
@@ -416,9 +416,9 @@ footer {
 <span class="control-check"><input id="filter-fan-method" type="checkbox"><label for="filter-fan-method">has Fan Method</label></span>
 <span class="control-check"><input id="filter-fan-test" type="checkbox"><label for="filter-fan-test">has Fan Test</label></span>
 <span class="control-check"><input id="filter-full-speed" type="checkbox"><label for="filter-full-speed">has Full Speed</label></span>
-<span id="filter-status" class="filter-status">47 of 47 dumps</span>
+<span id="filter-status" class="filter-status">48 of 48 dumps</span>
 </div>
-<noscript><p class="note">Filter and sorting require JavaScript. All 47 dumps and their tables are shown below.</p></noscript>
+<noscript><p class="note">Filter and sorting require JavaScript. All 48 dumps and their tables are shown below.</p></noscript>
 <div class="table-wrap main-table-wrap">
 <table id="main-table" class="main-table">
 <thead>
@@ -427,6 +427,7 @@ footer {
 <tbody>
 <tr data-anchor="R3CN44WW" data-fan-method="yes" data-fan-test="yes" data-full-speed="yes"><td class="mono nowrap"><a href="#R3CN44WW">R3CN44WW</a></td><td class="machine-cell">LOQ 15IRX10</td><td class="mono nowrap">83JE</td><td class="nowrap">yes</td><td class="nowrap">yes</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">3</td><td class="source-cell">own machine</td></tr>
 <tr data-anchor="LZCN32WW" data-fan-method="yes" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#LZCN32WW">LZCN32WW</a></td><td class="machine-cell">LOQ 15IRH8</td><td class="mono nowrap">82XV</td><td class="nowrap">yes</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">4</td><td class="source-cell"><a href="https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/LOQ/LOQ%2015IRH8%2082XV/2941E20C751F" rel="noopener">public dump</a></td></tr>
+<tr data-anchor="LZCN45WW" data-fan-method="yes" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#LZCN45WW">LZCN45WW</a></td><td class="machine-cell">LOQ 16IRH8</td><td class="mono nowrap">82XW</td><td class="nowrap">yes</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">4</td><td class="source-cell">sent by its owner</td></tr>
 <tr data-anchor="LYCN50WW" data-fan-method="yes" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#LYCN50WW">LYCN50WW</a></td><td class="machine-cell">LOQ 15APH8</td><td class="mono nowrap">82XT</td><td class="nowrap">yes</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">4</td><td class="source-cell"><a href="https://github.com/johnfanv2/LenovoLegionLinux/issues/602" rel="noopener">public dump</a></td></tr>
 <tr data-anchor="NZCN28WW" data-fan-method="yes" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#NZCN28WW">NZCN28WW</a></td><td class="machine-cell">LOQ</td><td class="mono nowrap">–</td><td class="nowrap">yes</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">4</td><td class="source-cell"><a href="https://github.com/johnfanv2/LenovoLegionLinux/issues/352" rel="noopener">public dump</a></td></tr>
 <tr data-anchor="NRCN25WW" data-fan-method="yes" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#NRCN25WW">NRCN25WW</a></td><td class="machine-cell">Legion Slim 5 16AHP9</td><td class="mono nowrap">83DH</td><td class="nowrap">yes</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">4</td><td class="source-cell"><a href="https://github.com/johnfanv2/LenovoLegionLinux/issues/516" rel="noopener">public dump</a></td></tr>
@@ -615,6 +616,126 @@ footer {
 <dt>Fan Test</dt><dd>no</dd>
 <dt>Full Speed</dt><dd>yes</dd>
 <dt>Source</dt><dd>public dump: <a href="https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/LOQ/LOQ%2015IRH8%2082XV/2941E20C751F" rel="noopener">https://raw.githubusercontent.com/linuxhw/ACPI/master/Notebook/Lenovo/LOQ/LOQ%2015IRH8%2082XV/2941E20C751F</a></dd>
+</dl>
+<div class="fw-table" data-table="1">
+<h4>Table 1 of 4</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5300</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5300</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+<div class="fw-table" data-table="2">
+<h4>Table 2 of 4</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">0</td><td class="num">1800</td><td class="num">2100</td><td class="num">2200</td><td class="num">2600</td><td class="num">3000</td><td class="num">3300</td><td class="num">3600</td><td class="num">4000</td><td class="num">4800</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">0</td><td class="num">1800</td><td class="num">2100</td><td class="num">2200</td><td class="num">2600</td><td class="num">3000</td><td class="num">3300</td><td class="num">3600</td><td class="num">4000</td><td class="num">4800</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">48</td><td class="num">55</td><td class="num">55</td><td class="num">60</td><td class="num">65</td><td class="num">83</td><td class="num">85</td><td class="num">94</td><td class="num">99</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">55</td><td class="num">55</td><td class="num">60</td><td class="num">65</td><td class="num">83</td><td class="num">85</td><td class="num">87</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">45</td><td class="num">52</td><td class="num">52</td><td class="num">59</td><td class="num">65</td><td class="num">75</td><td class="num">80</td><td class="num">105</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+<div class="fw-table" data-table="3">
+<h4>Table 3 of 4</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">0</td><td class="num">1700</td><td class="num">1900</td><td class="num">2100</td><td class="num">2400</td><td class="num">2900</td><td class="num">3200</td><td class="num">3500</td><td class="num">3800</td><td class="num">5000</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">0</td><td class="num">1700</td><td class="num">1900</td><td class="num">2100</td><td class="num">2400</td><td class="num">2900</td><td class="num">3200</td><td class="num">3500</td><td class="num">3800</td><td class="num">5000</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">48</td><td class="num">55</td><td class="num">55</td><td class="num">60</td><td class="num">65</td><td class="num">83</td><td class="num">85</td><td class="num">94</td><td class="num">99</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">55</td><td class="num">55</td><td class="num">60</td><td class="num">65</td><td class="num">83</td><td class="num">85</td><td class="num">87</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">45</td><td class="num">52</td><td class="num">52</td><td class="num">59</td><td class="num">65</td><td class="num">75</td><td class="num">80</td><td class="num">105</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+<div class="fw-table" data-table="4">
+<h4>Table 4 of 4</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2200</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">3900</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2200</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">3900</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+</section>
+<section class="dump-detail" id="LZCN45WW">
+<div class="detail-head">
+<h3>LZCN45WW — LOQ 16IRH8 (82XW)</h3>
+<span class="detail-links"><a href="#LZCN45WW">link</a> | <a href="#dumps">back to table</a></span>
+</div>
+<dl class="meta">
+<dt>BIOS version</dt><dd class="mono">LZCN45WW</dd>
+<dt>BIOS family</dt><dd class="mono">LZCN</dd>
+<dt>Machine</dt><dd>LOQ 16IRH8</dd>
+<dt>Type</dt><dd class="mono">82XW</dd>
+<dt>Fan Method</dt><dd>yes (Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode)</dd>
+<dt>Fan Test</dt><dd>no</dd>
+<dt>Full Speed</dt><dd>yes</dd>
+<dt>Source</dt><dd>sent by its owner</dd>
 </dl>
 <div class="fw-table" data-table="1">
 <h4>Table 1 of 4</h4>
