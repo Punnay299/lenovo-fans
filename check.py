@@ -471,6 +471,23 @@ def main():
                 want_cd00 = "Capability Data 00 fans: none"
             same(f"{ttag}: capability_data_00_fans", gt["cd00"], want_cd00)
 
+    # The measured speeds of one laptop: the page says that they are the listed speeds of Table 1
+    block = re.search(r'<table id="measured-table">.*?</table>', raw_html, re.S)
+    same("measured table present", block is not None, True)
+    rows = re.findall(
+        r'<tr data-level="(\d+)"><th scope="row">(\d+)</th><td class="num">(\d+)</td><td class="num">(\d+)</td></tr>',
+        block.group(0) if block else "",
+    )
+    same("measured levels", [r[0] for r in rows], ["2", "3", "6", "7"])
+    own = [d for d in dumps if d["bios_version"] == "R3CN44WW"]
+    same("measured laptop is listed once", len(own), 1)
+    for level, label, fan1, fan2 in rows:
+        same(f"measured level {level}: label", label, level)
+        for got, fan in ((fan1, 1), (fan2, 2)):
+            want = [s["rpm"] for s in own[0]["tables"][0]["speeds"] if s["fan"] == fan][0][int(level) - 1]
+            same(f"measured level {level}, fan {fan}", int(got), want)
+            numbers_checked += 1
+
     # Ensure intro date matches data.json
     same("as_of date in page", data["as_of"] in raw_html, True)
 

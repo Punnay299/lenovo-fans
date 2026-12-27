@@ -634,6 +634,45 @@ def source_detail_html(dump):
     return f'{esc(dump["source"])}: <a href="{escaped}" rel="noopener">{escaped}</a>{suffix}'
 
 
+# Speeds that the firmware of one laptop reported while one level was in use: level -> (fan 1, fan 2), in RPM.
+MEASURED_BIOS = "R3CN44WW"
+MEASURED_TABLE = 1
+MEASURED = {2: (1100, 1400), 3: (1600, 1700), 6: (2400, 2700), 7: (3000, 3300)}
+
+
+def render_measured(dumps, anchors):
+    index = [i for i, d in enumerate(dumps) if d["bios_version"] == MEASURED_BIOS]
+    if len(index) != 1:
+        raise ValueError(f"{MEASURED_BIOS}: {len(index)} dumps")
+    dump = dumps[index[0]]
+    listed = {s["fan"]: s["rpm"] for s in dump["tables"][MEASURED_TABLE - 1]["speeds"]}
+    rows = []
+    for level, speeds in MEASURED.items():
+        # The text of the section says that they are the listed speeds.
+        if speeds != (listed[1][level - 1], listed[2][level - 1]):
+            raise ValueError(f"level {level}: measured {speeds}, not the listed speeds")
+        cells = "".join(f'<td class="num">{esc(rpm)}</td>' for rpm in speeds)
+        rows.append(f'<tr data-level="{level}"><th scope="row">{level}</th>{cells}</tr>')
+    name = f'{dump["machine_name"]} {dump["machine_type"]}'
+    return (
+        f'<p>{esc(name)}, BIOS <a href="#{esc(anchors[index[0]])}">{MEASURED_BIOS}</a>, on 24 and 27 December 2026. '
+        "The speeds are the values that the firmware reports, in steps of 100 RPM. "
+        "This is one laptop, so it does not show what other models do.</p>\n"
+        '<div class="table-wrap">\n'
+        '<table id="measured-table">\n'
+        '<thead>\n<tr><th scope="col">Level in use</th><th scope="col" class="num">Fan 1 (RPM)</th>'
+        '<th scope="col" class="num">Fan 2 (RPM)</th></tr>\n</thead>\n'
+        "<tbody>\n" + "\n".join(rows) + "\n</tbody>\n</table>\n</div>\n"
+        '<ul class="files-list">\n'
+        f"<li>The firmware uses Table {MEASURED_TABLE} of {len(dump['tables'])} on this laptop.</li>\n"
+        "<li>At each of these levels, both fans ran at the speeds that this table lists for them. "
+        "Fan 2 follows its own row: 100 RPM above fan 1 at level 3, and 300 RPM above it at the other three.</li>\n"
+        "<li>With a target of 5400 RPM, the highest Fan Test limit, both fans reached 4600 RPM. The reason is not known.</li>\n"
+        "<li>The other levels were not measured.</li>\n"
+        "</ul>"
+    )
+
+
 def render_counts(totals):
     rows = []
     known = {k for k, _ in TOTAL_LABELS}
@@ -881,7 +920,7 @@ def build_html(data):
 <main>
 <header>
 <h1>Lenovo laptop fan tables</h1>
-<p>Fan tables for the {thermal_mode} thermal mode (0xFF) from ACPI dumps of Lenovo laptops and handhelds, as of {as_of}. Every value was read from disassembled firmware text by a script; nothing was measured on a machine, except that one dump was taken on the author's own. This data is not from Lenovo and covers only the dumps that could be found.</p>
+<p>Fan tables for the {thermal_mode} thermal mode (0xFF) from ACPI dumps of Lenovo laptops and handhelds, as of {as_of}. Every value in the tables was read from disassembled firmware text by a script, not measured. <a href="#measured">What was measured on one laptop</a> has its own section. This data is not from Lenovo and covers only the dumps that could be found.</p>
 <p class="notice">These tables are for reference. Do not write values to the firmware based on this page: wrong values can stop the fans.</p>
 </header>
 
@@ -889,6 +928,11 @@ def build_html(data):
 <h2>Counts</h2>
 <p>These counts are dumps, not models. A dump whose BIOS version is not known counts as a BIOS family of its own.</p>
 {render_counts(data["totals"])}
+</section>
+
+<section id="measured">
+<h2>Measured on one laptop</h2>
+{render_measured(dumps, anchors)}
 </section>
 
 <section id="dumps">
@@ -927,7 +971,7 @@ def build_html(data):
 <dt>Fan numbers</dt>
 <dd>The fans present in <code>speeds</code>. When tables in the same dump list different sets of fans, each distinct set is separated by <code>|</code>.</dd>
 <dt>Tables (Table N of M)</dt>
-<dd>The custom mode tables in the firmware. Often there are several, and the firmware picks one at run time; which one a given machine uses is not in this file. The number N is a running number in the order the script found them and has no meaning in the firmware. Two tables can look the same if they differ only in fields that are not listed.</dd>
+<dd>The custom mode tables in the firmware. Often there are several, and the firmware picks one at run time; which one a given machine uses is not visible in the dump. The number N is a running number in the order the script found them and has no meaning in the firmware. Two tables can look the same if they differ only in fields that are not listed.</dd>
 <dt>Speeds</dt>
 <dd>For each fan, the speed of each level in RPM (<code>FanTable_Data</code>). The first value is level 1. The speeds of a fan do not always rise.</dd>
 <dt>Temperatures</dt>

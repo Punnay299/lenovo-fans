@@ -1,7 +1,7 @@
 # Lenovo fan tables from ACPI dumps: the fields of data.json
 
-48 dumps of the ACPI tables of Lenovo laptops and handhelds. Every value was read from the disassembled firmware text by a script. Nothing was measured on a machine,
-except that one dump was taken on the author's own. What the embedded controller does with a table is not visible in ACPI.
+48 dumps of the ACPI tables of Lenovo laptops and handhelds. Every value was read from the disassembled firmware text by a script. Nothing in this file was measured.
+What was measured on one laptop is on the page, in "Measured on one laptop". What the embedded controller does with a table is not visible in ACPI.
 
 `null` means "not known", or, for `source_url`, that there is no public copy. An empty list means that the firmware has none.
 
@@ -40,4 +40,4 @@ the firmware, it follows every case, and each different result is one table. Two
 
 **The other files**
 - `fan-tables.txt`: the same tables as plain text.
-- `check.py`: reads `index.html` back and checks that every value matches `data.json`, and that no dump or table is missing: `python3 check.py`.
+- `check.py`: reads `index.html` back and checks that every value matches `data.json`, that no dump or table is missing, and that the measured speeds are those of their level: `python3 check.py`.

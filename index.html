@@ -380,7 +380,7 @@ footer {
 <main>
 <header>
 <h1>Lenovo laptop fan tables</h1>
-<p>Fan tables for the custom thermal mode (0xFF) from ACPI dumps of Lenovo laptops and handhelds, as of 2026-12-25. Every value was read from disassembled firmware text by a script; nothing was measured on a machine, except that one dump was taken on the author's own. This data is not from Lenovo and covers only the dumps that could be found.</p>
+<p>Fan tables for the custom thermal mode (0xFF) from ACPI dumps of Lenovo laptops and handhelds, as of 2026-12-25. Every value in the tables was read from disassembled firmware text by a script, not measured. <a href="#measured">What was measured on one laptop</a> has its own section. This data is not from Lenovo and covers only the dumps that could be found.</p>
 <p class="notice">These tables are for reference. Do not write values to the firmware based on this page: wrong values can stop the fans.</p>
 </header>
 
@@ -406,6 +406,30 @@ footer {
 </tbody>
 </table>
 </div>
+</section>
+
+<section id="measured">
+<h2>Measured on one laptop</h2>
+<p>LOQ 15IRX10 83JE, BIOS <a href="#R3CN44WW">R3CN44WW</a>, on 24 and 27 December 2026. The speeds are the values that the firmware reports, in steps of 100 RPM. This is one laptop, so it does not show what other models do.</p>
+<div class="table-wrap">
+<table id="measured-table">
+<thead>
+<tr><th scope="col">Level in use</th><th scope="col" class="num">Fan 1 (RPM)</th><th scope="col" class="num">Fan 2 (RPM)</th></tr>
+</thead>
+<tbody>
+<tr data-level="2"><th scope="row">2</th><td class="num">1100</td><td class="num">1400</td></tr>
+<tr data-level="3"><th scope="row">3</th><td class="num">1600</td><td class="num">1700</td></tr>
+<tr data-level="6"><th scope="row">6</th><td class="num">2400</td><td class="num">2700</td></tr>
+<tr data-level="7"><th scope="row">7</th><td class="num">3000</td><td class="num">3300</td></tr>
+</tbody>
+</table>
+</div>
+<ul class="files-list">
+<li>The firmware uses Table 1 of 3 on this laptop.</li>
+<li>At each of these levels, both fans ran at the speeds that this table lists for them. Fan 2 follows its own row: 100 RPM above fan 1 at level 3, and 300 RPM above it at the other three.</li>
+<li>With a target of 5400 RPM, the highest Fan Test limit, both fans reached 4600 RPM. The reason is not known.</li>
+<li>The other levels were not measured.</li>
+</ul>
 </section>
 
 <section id="dumps">
@@ -3724,7 +3748,7 @@ footer {
 <dt>Fan numbers</dt>
 <dd>The fans present in <code>speeds</code>. When tables in the same dump list different sets of fans, each distinct set is separated by <code>|</code>.</dd>
 <dt>Tables (Table N of M)</dt>
-<dd>The custom mode tables in the firmware. Often there are several, and the firmware picks one at run time; which one a given machine uses is not in this file. The number N is a running number in the order the script found them and has no meaning in the firmware. Two tables can look the same if they differ only in fields that are not listed.</dd>
+<dd>The custom mode tables in the firmware. Often there are several, and the firmware picks one at run time; which one a given machine uses is not visible in the dump. The number N is a running number in the order the script found them and has no meaning in the firmware. Two tables can look the same if they differ only in fields that are not listed.</dd>
 <dt>Speeds</dt>
 <dd>For each fan, the speed of each level in RPM (<code>FanTable_Data</code>). The first value is level 1. The speeds of a fan do not always rise.</dd>
 <dt>Temperatures</dt>

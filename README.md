@@ -1,7 +1,8 @@
 # Lenovo laptop fan tables
 
 Static reference page showing custom thermal mode (0xFF) fan tables read by a
-script from disassembled ACPI dumps of Lenovo laptops and handhelds. Hosted at
+script from disassembled ACPI dumps of Lenovo laptops and handhelds, and the fan
+speeds measured on one of these laptops. Hosted at
 https://punnay299.github.io/lenovo-fans/. This data is not from Lenovo and
 covers only the dumps that could be found.
 
