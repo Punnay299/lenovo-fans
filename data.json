@@ -1,16 +1,16 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-28",
  "thermal_mode": "custom",
  "totals": {
-  "all": {"dumps": 48, "bios_families": 40},
-  "fan_method": {"dumps": 33, "bios_families": 27},
+  "all": {"dumps": 57, "bios_families": 40},
+  "fan_method": {"dumps": 34, "bios_families": 28},
   "fan_test": {"dumps": 16, "bios_families": 14},
-  "full_speed": {"dumps": 36, "bios_families": 29},
+  "full_speed": {"dumps": 45, "bios_families": 29},
   "fan_method_and_fan_test": {"dumps": 16, "bios_families": 14},
-  "fan_method_and_full_speed": {"dumps": 33, "bios_families": 27},
+  "fan_method_and_full_speed": {"dumps": 34, "bios_families": 28},
   "fan_test_and_full_speed": {"dumps": 16, "bios_families": 14},
   "all_three": {"dumps": 16, "bios_families": 14},
-  "fan_method_and_full_speed_without_fan_test": {"dumps": 17, "bios_families": 13},
+  "fan_method_and_full_speed_without_fan_test": {"dumps": 18, "bios_families": 14},
   "none_of_the_three": {"dumps": 12, "bios_families": 11}
  },
  "dumps": [
@@ -1708,6 +1708,258 @@
       {"fan": 2, "min_rpm": 1700, "max_rpm": 5700}
      ],
      "capability_data_00_fans": [1]
+    }
+   ]
+  },
+  {
+   "bios_version": "N3CN26WW",
+   "bios_family": "N3CN",
+   "machine_name": "Legion Go",
+   "machine_type": "83E1",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN26WW",
+   "fan_method": "yes",
+   "fan_method_reason": "Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N3CN28WW-beta",
+   "bios_family": "N3CN",
+   "machine_name": "Legion Go",
+   "machine_type": "83E1",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN28WW-beta",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N3CN28WW",
+   "bios_family": "N3CN",
+   "machine_name": "Legion Go",
+   "machine_type": "83E1",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN28WW",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N3CN29WW-beta",
+   "bios_family": "N3CN",
+   "machine_name": "Legion Go",
+   "machine_type": "83E1",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW-beta",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N3CN29WW",
+   "bios_family": "N3CN",
+   "machine_name": "Legion Go",
+   "machine_type": "83E1",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N3CN29WW-TDP2",
+   "bios_family": "N3CN",
+   "machine_name": "Legion Go",
+   "machine_type": "83E1",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW-TDP2",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N3CN31WW-beta",
+   "bios_family": "N3CN",
+   "machine_name": "Legion Go",
+   "machine_type": "83E1",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN31WW-beta",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N3CN31WW-beta2",
+   "bios_family": "N3CN",
+   "machine_name": "Legion Go",
+   "machine_type": "83E1",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN31WW-beta2",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
+    }
+   ]
+  },
+  {
+   "bios_version": "N3CN35WW",
+   "bios_family": "N3CN",
+   "machine_name": "Legion Go",
+   "machine_type": "83E1",
+   "source": "public dump",
+   "source_url": "https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN35WW",
+   "fan_method": "no",
+   "fan_method_reason": "Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100",
+   "fan_test": "no",
+   "full_speed": "yes",
+   "tables": [
+    {
+     "table": 1,
+     "speeds": [
+      {"fan": 1, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]},
+      {"fan": 2, "rpm": [1400, 1700, 1900, 2500, 2700, 2900, 3100, 3500, 4500, 5200]}
+     ],
+     "temperatures": [
+      {"fan": 1, "sensor": 4, "values": [60, 70, 73, 77, 79, 82, 85, 92, 97, 100]},
+      {"fan": 2, "sensor": 5, "values": [48, 60, 66, 70, 74, 77, 81, 85, 89, 100]},
+      {"fan": 1, "sensor": 1, "values": [42, 63, 74, 76, 78, 80, 90, 95, 105, 120]}
+     ],
+     "fan_test_limits": [],
+     "capability_data_00_fans": [1, 2]
     }
    ]
   },

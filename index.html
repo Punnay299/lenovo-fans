@@ -380,7 +380,7 @@ footer {
 <main>
 <header>
 <h1>Lenovo laptop fan tables</h1>
-<p>Fan tables for the custom thermal mode (0xFF) from ACPI dumps of Lenovo laptops and handhelds, as of 2026-12-25. Every value in the tables was read from disassembled firmware text by a script, not measured. <a href="#measured">What was measured on one laptop</a> has its own section. This data is not from Lenovo and covers only the dumps that could be found.</p>
+<p>Fan tables for the custom thermal mode (0xFF) from ACPI dumps of Lenovo laptops and handhelds, as of 2026-12-28. Every value in the tables was read from disassembled firmware text by a script, not measured. <a href="#measured">What was measured on one laptop</a> has its own section. This data is not from Lenovo and covers only the dumps that could be found.</p>
 <p class="notice">These tables are for reference. Do not write values to the firmware based on this page: wrong values can stop the fans.</p>
 </header>
 
@@ -393,15 +393,15 @@ footer {
 <tr><th scope="col">Combination</th><th scope="col" class="num">Dumps</th><th scope="col" class="num">BIOS families</th></tr>
 </thead>
 <tbody>
-<tr data-total-key="all"><th scope="row">All dumps</th><td class="num">48</td><td class="num">40</td></tr>
-<tr data-total-key="fan_method"><th scope="row">Fan Method</th><td class="num">33</td><td class="num">27</td></tr>
+<tr data-total-key="all"><th scope="row">All dumps</th><td class="num">57</td><td class="num">40</td></tr>
+<tr data-total-key="fan_method"><th scope="row">Fan Method</th><td class="num">34</td><td class="num">28</td></tr>
 <tr data-total-key="fan_test"><th scope="row">Fan Test</th><td class="num">16</td><td class="num">14</td></tr>
-<tr data-total-key="full_speed"><th scope="row">Full Speed</th><td class="num">36</td><td class="num">29</td></tr>
+<tr data-total-key="full_speed"><th scope="row">Full Speed</th><td class="num">45</td><td class="num">29</td></tr>
 <tr data-total-key="fan_method_and_fan_test"><th scope="row">Fan Method and Fan Test</th><td class="num">16</td><td class="num">14</td></tr>
-<tr data-total-key="fan_method_and_full_speed"><th scope="row">Fan Method and Full Speed</th><td class="num">33</td><td class="num">27</td></tr>
+<tr data-total-key="fan_method_and_full_speed"><th scope="row">Fan Method and Full Speed</th><td class="num">34</td><td class="num">28</td></tr>
 <tr data-total-key="fan_test_and_full_speed"><th scope="row">Fan Test and Full Speed</th><td class="num">16</td><td class="num">14</td></tr>
 <tr data-total-key="all_three"><th scope="row">All three</th><td class="num">16</td><td class="num">14</td></tr>
-<tr data-total-key="fan_method_and_full_speed_without_fan_test"><th scope="row">Fan Method and Full Speed, without Fan Test</th><td class="num">17</td><td class="num">13</td></tr>
+<tr data-total-key="fan_method_and_full_speed_without_fan_test"><th scope="row">Fan Method and Full Speed, without Fan Test</th><td class="num">18</td><td class="num">14</td></tr>
 <tr data-total-key="none_of_the_three"><th scope="row">None of the three</th><td class="num">12</td><td class="num">11</td></tr>
 </tbody>
 </table>
@@ -440,9 +440,9 @@ footer {
 <span class="control-check"><input id="filter-fan-method" type="checkbox"><label for="filter-fan-method">has Fan Method</label></span>
 <span class="control-check"><input id="filter-fan-test" type="checkbox"><label for="filter-fan-test">has Fan Test</label></span>
 <span class="control-check"><input id="filter-full-speed" type="checkbox"><label for="filter-full-speed">has Full Speed</label></span>
-<span id="filter-status" class="filter-status">48 of 48 dumps</span>
+<span id="filter-status" class="filter-status">57 of 57 dumps</span>
 </div>
-<noscript><p class="note">Filter and sorting require JavaScript. All 48 dumps and their tables are shown below.</p></noscript>
+<noscript><p class="note">Filter and sorting require JavaScript. All 57 dumps and their tables are shown below.</p></noscript>
 <div class="table-wrap main-table-wrap">
 <table id="main-table" class="main-table">
 <thead>
@@ -482,6 +482,15 @@ footer {
 <tr data-anchor="SMCN19WW" data-fan-method="yes" data-fan-test="yes" data-full-speed="yes"><td class="mono nowrap"><a href="#SMCN19WW">SMCN19WW</a></td><td class="machine-cell">Legion Pro 7 16AFR10H</td><td class="mono nowrap">83RU</td><td class="nowrap">yes</td><td class="nowrap">yes</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2, 4</td><td class="num">4</td><td class="source-cell"><a href="https://github.com/johnfanv2/LenovoLegionLinux/issues/624" rel="noopener">public dump</a></td></tr>
 <tr data-anchor="SUCN15WW" data-fan-method="yes" data-fan-test="yes" data-full-speed="yes"><td class="mono nowrap"><a href="#SUCN15WW">SUCN15WW</a></td><td class="machine-cell">LOQ 15ARP10E</td><td class="mono nowrap">83S0</td><td class="nowrap">yes</td><td class="nowrap">yes</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/johnfanv2/LenovoLegionLinux/issues/666" rel="noopener">public dump</a></td></tr>
 <tr data-anchor="UACN23WW" data-fan-method="yes" data-fan-test="yes" data-full-speed="yes"><td class="mono nowrap"><a href="#UACN23WW">UACN23WW</a></td><td class="machine-cell">Legion 7 15ASH11</td><td class="mono nowrap">83V9</td><td class="nowrap">yes</td><td class="nowrap">yes</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">2</td><td class="source-cell"><a href="https://github.com/johnfanv2/LenovoLegionLinux/issues/657" rel="noopener">public dump</a></td></tr>
+<tr data-anchor="N3CN26WW" data-fan-method="yes" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#N3CN26WW">N3CN26WW</a></td><td class="machine-cell">Legion Go</td><td class="mono nowrap">83E1</td><td class="nowrap">yes</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN26WW" rel="noopener">public dump</a></td></tr>
+<tr data-anchor="N3CN28WW-beta" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#N3CN28WW-beta">N3CN28WW-beta</a></td><td class="machine-cell">Legion Go</td><td class="mono nowrap">83E1</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN28WW-beta" rel="noopener">public dump</a></td></tr>
+<tr data-anchor="N3CN28WW" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#N3CN28WW">N3CN28WW</a></td><td class="machine-cell">Legion Go</td><td class="mono nowrap">83E1</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN28WW" rel="noopener">public dump</a></td></tr>
+<tr data-anchor="N3CN29WW-beta" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#N3CN29WW-beta">N3CN29WW-beta</a></td><td class="machine-cell">Legion Go</td><td class="mono nowrap">83E1</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW-beta" rel="noopener">public dump</a></td></tr>
+<tr data-anchor="N3CN29WW" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#N3CN29WW">N3CN29WW</a></td><td class="machine-cell">Legion Go</td><td class="mono nowrap">83E1</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW" rel="noopener">public dump</a></td></tr>
+<tr data-anchor="N3CN29WW-TDP2" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#N3CN29WW-TDP2">N3CN29WW-TDP2</a></td><td class="machine-cell">Legion Go</td><td class="mono nowrap">83E1</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW-TDP2" rel="noopener">public dump</a></td></tr>
+<tr data-anchor="N3CN31WW-beta" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#N3CN31WW-beta">N3CN31WW-beta</a></td><td class="machine-cell">Legion Go</td><td class="mono nowrap">83E1</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN31WW-beta" rel="noopener">public dump</a></td></tr>
+<tr data-anchor="N3CN31WW-beta2" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#N3CN31WW-beta2">N3CN31WW-beta2</a></td><td class="machine-cell">Legion Go</td><td class="mono nowrap">83E1</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN31WW-beta2" rel="noopener">public dump</a></td></tr>
+<tr data-anchor="N3CN35WW" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#N3CN35WW">N3CN35WW</a></td><td class="machine-cell">Legion Go</td><td class="mono nowrap">83E1</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN35WW" rel="noopener">public dump</a></td></tr>
 <tr data-anchor="N3CN39WW" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#N3CN39WW">N3CN39WW</a></td><td class="machine-cell">Legion Go</td><td class="mono nowrap">83E1</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">1, 2</td><td class="num">1</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN39WW" rel="noopener">public dump</a></td></tr>
 <tr data-anchor="QCCN16WW" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#QCCN16WW">QCCN16WW</a></td><td class="machine-cell">Legion Go S</td><td class="mono nowrap">83L3</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">–</td><td class="num">0</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go_s/acpi/QCCN16WW" rel="noopener">public dump</a></td></tr>
 <tr data-anchor="QCCN17WW" data-fan-method="no" data-fan-test="no" data-full-speed="yes"><td class="mono nowrap"><a href="#QCCN17WW">QCCN17WW</a></td><td class="machine-cell">Legion Go S</td><td class="mono nowrap">83L3</td><td class="nowrap">no</td><td class="nowrap">no</td><td class="nowrap">yes</td><td class="mono nowrap">–</td><td class="num">0</td><td class="source-cell"><a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go_s/acpi/QCCN17WW-query-rename" rel="noopener">public dump</a></td></tr>
@@ -3448,6 +3457,384 @@ footer {
 </table>
 </div>
 <p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1</span></p>
+</div>
+</section>
+<section class="dump-detail" id="N3CN26WW">
+<div class="detail-head">
+<h3>N3CN26WW — Legion Go (83E1)</h3>
+<span class="detail-links"><a href="#N3CN26WW">link</a> | <a href="#dumps">back to table</a></span>
+</div>
+<dl class="meta">
+<dt>BIOS version</dt><dd class="mono">N3CN26WW</dd>
+<dt>BIOS family</dt><dd class="mono">N3CN</dd>
+<dt>Machine</dt><dd>Legion Go</dd>
+<dt>Type</dt><dd class="mono">83E1</dd>
+<dt>Fan Method</dt><dd>yes (Fan_Get_Table returns a level for each point, and Fan Table Data has valid rows for the custom mode)</dd>
+<dt>Fan Test</dt><dd>no</dd>
+<dt>Full Speed</dt><dd>yes</dd>
+<dt>Source</dt><dd>public dump: <a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN26WW" rel="noopener">https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN26WW</a></dd>
+</dl>
+<div class="fw-table" data-table="1">
+<h4>Table 1 of 1</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+</section>
+<section class="dump-detail" id="N3CN28WW-beta">
+<div class="detail-head">
+<h3>N3CN28WW-beta — Legion Go (83E1)</h3>
+<span class="detail-links"><a href="#N3CN28WW-beta">link</a> | <a href="#dumps">back to table</a></span>
+</div>
+<dl class="meta">
+<dt>BIOS version</dt><dd class="mono">N3CN28WW-beta</dd>
+<dt>BIOS family</dt><dd class="mono">N3CN</dd>
+<dt>Machine</dt><dd>Legion Go</dd>
+<dt>Type</dt><dd class="mono">83E1</dd>
+<dt>Fan Method</dt><dd>no (Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100)</dd>
+<dt>Fan Test</dt><dd>no</dd>
+<dt>Full Speed</dt><dd>yes</dd>
+<dt>Source</dt><dd>public dump: <a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN28WW-beta" rel="noopener">https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN28WW-beta</a></dd>
+</dl>
+<div class="fw-table" data-table="1">
+<h4>Table 1 of 1</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+</section>
+<section class="dump-detail" id="N3CN28WW">
+<div class="detail-head">
+<h3>N3CN28WW — Legion Go (83E1)</h3>
+<span class="detail-links"><a href="#N3CN28WW">link</a> | <a href="#dumps">back to table</a></span>
+</div>
+<dl class="meta">
+<dt>BIOS version</dt><dd class="mono">N3CN28WW</dd>
+<dt>BIOS family</dt><dd class="mono">N3CN</dd>
+<dt>Machine</dt><dd>Legion Go</dd>
+<dt>Type</dt><dd class="mono">83E1</dd>
+<dt>Fan Method</dt><dd>no (Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100)</dd>
+<dt>Fan Test</dt><dd>no</dd>
+<dt>Full Speed</dt><dd>yes</dd>
+<dt>Source</dt><dd>public dump: <a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN28WW" rel="noopener">https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN28WW</a></dd>
+</dl>
+<div class="fw-table" data-table="1">
+<h4>Table 1 of 1</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+</section>
+<section class="dump-detail" id="N3CN29WW-beta">
+<div class="detail-head">
+<h3>N3CN29WW-beta — Legion Go (83E1)</h3>
+<span class="detail-links"><a href="#N3CN29WW-beta">link</a> | <a href="#dumps">back to table</a></span>
+</div>
+<dl class="meta">
+<dt>BIOS version</dt><dd class="mono">N3CN29WW-beta</dd>
+<dt>BIOS family</dt><dd class="mono">N3CN</dd>
+<dt>Machine</dt><dd>Legion Go</dd>
+<dt>Type</dt><dd class="mono">83E1</dd>
+<dt>Fan Method</dt><dd>no (Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100)</dd>
+<dt>Fan Test</dt><dd>no</dd>
+<dt>Full Speed</dt><dd>yes</dd>
+<dt>Source</dt><dd>public dump: <a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW-beta" rel="noopener">https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW-beta</a></dd>
+</dl>
+<div class="fw-table" data-table="1">
+<h4>Table 1 of 1</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+</section>
+<section class="dump-detail" id="N3CN29WW">
+<div class="detail-head">
+<h3>N3CN29WW — Legion Go (83E1)</h3>
+<span class="detail-links"><a href="#N3CN29WW">link</a> | <a href="#dumps">back to table</a></span>
+</div>
+<dl class="meta">
+<dt>BIOS version</dt><dd class="mono">N3CN29WW</dd>
+<dt>BIOS family</dt><dd class="mono">N3CN</dd>
+<dt>Machine</dt><dd>Legion Go</dd>
+<dt>Type</dt><dd class="mono">83E1</dd>
+<dt>Fan Method</dt><dd>no (Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100)</dd>
+<dt>Fan Test</dt><dd>no</dd>
+<dt>Full Speed</dt><dd>yes</dd>
+<dt>Source</dt><dd>public dump: <a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW" rel="noopener">https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW</a></dd>
+</dl>
+<div class="fw-table" data-table="1">
+<h4>Table 1 of 1</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+</section>
+<section class="dump-detail" id="N3CN29WW-TDP2">
+<div class="detail-head">
+<h3>N3CN29WW-TDP2 — Legion Go (83E1)</h3>
+<span class="detail-links"><a href="#N3CN29WW-TDP2">link</a> | <a href="#dumps">back to table</a></span>
+</div>
+<dl class="meta">
+<dt>BIOS version</dt><dd class="mono">N3CN29WW-TDP2</dd>
+<dt>BIOS family</dt><dd class="mono">N3CN</dd>
+<dt>Machine</dt><dd>Legion Go</dd>
+<dt>Type</dt><dd class="mono">83E1</dd>
+<dt>Fan Method</dt><dd>no (Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100)</dd>
+<dt>Fan Test</dt><dd>no</dd>
+<dt>Full Speed</dt><dd>yes</dd>
+<dt>Source</dt><dd>public dump: <a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW-TDP2" rel="noopener">https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW-TDP2</a></dd>
+</dl>
+<div class="fw-table" data-table="1">
+<h4>Table 1 of 1</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+</section>
+<section class="dump-detail" id="N3CN31WW-beta">
+<div class="detail-head">
+<h3>N3CN31WW-beta — Legion Go (83E1)</h3>
+<span class="detail-links"><a href="#N3CN31WW-beta">link</a> | <a href="#dumps">back to table</a></span>
+</div>
+<dl class="meta">
+<dt>BIOS version</dt><dd class="mono">N3CN31WW-beta</dd>
+<dt>BIOS family</dt><dd class="mono">N3CN</dd>
+<dt>Machine</dt><dd>Legion Go</dd>
+<dt>Type</dt><dd class="mono">83E1</dd>
+<dt>Fan Method</dt><dd>no (Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100)</dd>
+<dt>Fan Test</dt><dd>no</dd>
+<dt>Full Speed</dt><dd>yes</dd>
+<dt>Source</dt><dd>public dump: <a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN31WW-beta" rel="noopener">https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN31WW-beta</a></dd>
+</dl>
+<div class="fw-table" data-table="1">
+<h4>Table 1 of 1</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+</section>
+<section class="dump-detail" id="N3CN31WW-beta2">
+<div class="detail-head">
+<h3>N3CN31WW-beta2 — Legion Go (83E1)</h3>
+<span class="detail-links"><a href="#N3CN31WW-beta2">link</a> | <a href="#dumps">back to table</a></span>
+</div>
+<dl class="meta">
+<dt>BIOS version</dt><dd class="mono">N3CN31WW-beta2</dd>
+<dt>BIOS family</dt><dd class="mono">N3CN</dd>
+<dt>Machine</dt><dd>Legion Go</dd>
+<dt>Type</dt><dd class="mono">83E1</dd>
+<dt>Fan Method</dt><dd>no (Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100)</dd>
+<dt>Fan Test</dt><dd>no</dd>
+<dt>Full Speed</dt><dd>yes</dd>
+<dt>Source</dt><dd>public dump: <a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN31WW-beta2" rel="noopener">https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN31WW-beta2</a></dd>
+</dl>
+<div class="fw-table" data-table="1">
+<h4>Table 1 of 1</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
+</div>
+</section>
+<section class="dump-detail" id="N3CN35WW">
+<div class="detail-head">
+<h3>N3CN35WW — Legion Go (83E1)</h3>
+<span class="detail-links"><a href="#N3CN35WW">link</a> | <a href="#dumps">back to table</a></span>
+</div>
+<dl class="meta">
+<dt>BIOS version</dt><dd class="mono">N3CN35WW</dd>
+<dt>BIOS family</dt><dd class="mono">N3CN</dd>
+<dt>Machine</dt><dd>Legion Go</dd>
+<dt>Type</dt><dd class="mono">83E1</dd>
+<dt>Fan Method</dt><dd>no (Fan_Get_Table returns another layout: its sensor table holds 10, 20, ... 100)</dd>
+<dt>Fan Test</dt><dd>no</dd>
+<dt>Full Speed</dt><dd>yes</dd>
+<dt>Source</dt><dd>public dump: <a href="https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN35WW" rel="noopener">https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN35WW</a></dd>
+</dl>
+<div class="fw-table" data-table="1">
+<h4>Table 1 of 1</h4>
+<div class="table-wrap">
+<table class="data-table speeds-table">
+<caption>Speeds by level (RPM)</caption>
+<thead><tr><th scope="col">Fan</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+<tr><th scope="row">fan 2</th><td class="num">1400</td><td class="num">1700</td><td class="num">1900</td><td class="num">2500</td><td class="num">2700</td><td class="num">2900</td><td class="num">3100</td><td class="num">3500</td><td class="num">4500</td><td class="num">5200</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table class="data-table temps-table">
+<caption>Temperatures by point (as stored)</caption>
+<thead><tr><th scope="col">Fan, sensor</th><th scope="col" class="num">1</th><th scope="col" class="num">2</th><th scope="col" class="num">3</th><th scope="col" class="num">4</th><th scope="col" class="num">5</th><th scope="col" class="num">6</th><th scope="col" class="num">7</th><th scope="col" class="num">8</th><th scope="col" class="num">9</th><th scope="col" class="num">10</th></tr></thead>
+<tbody>
+<tr><th scope="row">fan 1, sensor 4</th><td class="num">60</td><td class="num">70</td><td class="num">73</td><td class="num">77</td><td class="num">79</td><td class="num">82</td><td class="num">85</td><td class="num">92</td><td class="num">97</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 2, sensor 5</th><td class="num">48</td><td class="num">60</td><td class="num">66</td><td class="num">70</td><td class="num">74</td><td class="num">77</td><td class="num">81</td><td class="num">85</td><td class="num">89</td><td class="num">100</td></tr>
+<tr><th scope="row">fan 1, sensor 1</th><td class="num">42</td><td class="num">63</td><td class="num">74</td><td class="num">76</td><td class="num">78</td><td class="num">80</td><td class="num">90</td><td class="num">95</td><td class="num">105</td><td class="num">120</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta-line">Fan Test limits: none</p>
+<p class="meta-line cd00-line">Capability Data 00 fans: <span class="mono">1, 2</span></p>
 </div>
 </section>
 <section class="dump-detail" id="N3CN39WW">

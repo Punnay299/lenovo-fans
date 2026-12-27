@@ -1,6 +1,6 @@
 # Lenovo fan tables from ACPI dumps: the fields of data.json
 
-48 dumps of the ACPI tables of Lenovo laptops and handhelds. Every value was read from the disassembled firmware text by a script. Nothing in this file was measured.
+57 dumps of the ACPI tables of Lenovo laptops and handhelds. Every value was read from the disassembled firmware text by a script. Nothing in this file was measured.
 What was measured on one laptop is on the page, in "Measured on one laptop". What the embedded controller does with a table is not visible in ACPI.
 
 `null` means "not known", or, for `source_url`, that there is no public copy. An empty list means that the firmware has none.

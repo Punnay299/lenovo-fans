@@ -14,7 +14,7 @@ Full Speed   Capability Data 00 entry 0x04020000 has VALID, GET and SET
 
 ========================================================================
 R3CN44WW, LOQ 15IRX10 83JE
-Source: own machine
+Source: my own laptop, not published yet
 Fan Method: yes, Fan Test: yes, Full Speed: yes
 
  Table 1 of 3
@@ -876,6 +876,123 @@ Fan Method: yes, Fan Test: yes, Full Speed: yes
   fan 1, sensor 4     58   58   58   58   61   64   68   71   76   81
   RPM entries in Capability Data 00: fan 1
   Fan Test limits: fan 1 1700-5700, fan 2 1700-5700
+
+========================================================================
+N3CN26WW, Legion Go 83E1
+Source: https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN26WW
+Fan Method: yes, Fan Test: no, Full Speed: yes
+
+  fan 1             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 2             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 1, sensor 4     60   70   73   77   79   82   85   92   97  100
+  fan 2, sensor 5     48   60   66   70   74   77   81   85   89  100
+  fan 1, sensor 1     42   63   74   76   78   80   90   95  105  120
+  RPM entries in Capability Data 00: fan 1, fan 2
+  Fan Test limits: none
+
+========================================================================
+N3CN28WW-beta, Legion Go 83E1
+Source: https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN28WW-beta
+Fan Method: no (Fan_Get_Table has another output: SensorTable[] is 10, 20, ... 100), Fan Test: no, Full Speed: yes
+
+  fan 1             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 2             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 1, sensor 4     60   70   73   77   79   82   85   92   97  100
+  fan 2, sensor 5     48   60   66   70   74   77   81   85   89  100
+  fan 1, sensor 1     42   63   74   76   78   80   90   95  105  120
+  RPM entries in Capability Data 00: fan 1, fan 2
+  Fan Test limits: none
+
+========================================================================
+N3CN28WW, Legion Go 83E1
+Source: https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN28WW
+Fan Method: no (Fan_Get_Table has another output: SensorTable[] is 10, 20, ... 100), Fan Test: no, Full Speed: yes
+
+  fan 1             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 2             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 1, sensor 4     60   70   73   77   79   82   85   92   97  100
+  fan 2, sensor 5     48   60   66   70   74   77   81   85   89  100
+  fan 1, sensor 1     42   63   74   76   78   80   90   95  105  120
+  RPM entries in Capability Data 00: fan 1, fan 2
+  Fan Test limits: none
+
+========================================================================
+N3CN29WW-beta, Legion Go 83E1
+Source: https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW-beta
+Fan Method: no (Fan_Get_Table has another output: SensorTable[] is 10, 20, ... 100), Fan Test: no, Full Speed: yes
+
+  fan 1             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 2             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 1, sensor 4     60   70   73   77   79   82   85   92   97  100
+  fan 2, sensor 5     48   60   66   70   74   77   81   85   89  100
+  fan 1, sensor 1     42   63   74   76   78   80   90   95  105  120
+  RPM entries in Capability Data 00: fan 1, fan 2
+  Fan Test limits: none
+
+========================================================================
+N3CN29WW, Legion Go 83E1
+Source: https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW
+Fan Method: no (Fan_Get_Table has another output: SensorTable[] is 10, 20, ... 100), Fan Test: no, Full Speed: yes
+
+  fan 1             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 2             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 1, sensor 4     60   70   73   77   79   82   85   92   97  100
+  fan 2, sensor 5     48   60   66   70   74   77   81   85   89  100
+  fan 1, sensor 1     42   63   74   76   78   80   90   95  105  120
+  RPM entries in Capability Data 00: fan 1, fan 2
+  Fan Test limits: none
+
+========================================================================
+N3CN29WW-TDP2, Legion Go 83E1
+Source: https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN29WW-TDP2
+Fan Method: no (Fan_Get_Table has another output: SensorTable[] is 10, 20, ... 100), Fan Test: no, Full Speed: yes
+
+  fan 1             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 2             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 1, sensor 4     60   70   73   77   79   82   85   92   97  100
+  fan 2, sensor 5     48   60   66   70   74   77   81   85   89  100
+  fan 1, sensor 1     42   63   74   76   78   80   90   95  105  120
+  RPM entries in Capability Data 00: fan 1, fan 2
+  Fan Test limits: none
+
+========================================================================
+N3CN31WW-beta, Legion Go 83E1
+Source: https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN31WW-beta
+Fan Method: no (Fan_Get_Table has another output: SensorTable[] is 10, 20, ... 100), Fan Test: no, Full Speed: yes
+
+  fan 1             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 2             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 1, sensor 4     60   70   73   77   79   82   85   92   97  100
+  fan 2, sensor 5     48   60   66   70   74   77   81   85   89  100
+  fan 1, sensor 1     42   63   74   76   78   80   90   95  105  120
+  RPM entries in Capability Data 00: fan 1, fan 2
+  Fan Test limits: none
+
+========================================================================
+N3CN31WW-beta2, Legion Go 83E1
+Source: https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN31WW-beta2
+Fan Method: no (Fan_Get_Table has another output: SensorTable[] is 10, 20, ... 100), Fan Test: no, Full Speed: yes
+
+  fan 1             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 2             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 1, sensor 4     60   70   73   77   79   82   85   92   97  100
+  fan 2, sensor 5     48   60   66   70   74   77   81   85   89  100
+  fan 1, sensor 1     42   63   74   76   78   80   90   95  105  120
+  RPM entries in Capability Data 00: fan 1, fan 2
+  Fan Test limits: none
+
+========================================================================
+N3CN35WW, Legion Go 83E1
+Source: https://github.com/hhd-dev/hwinfo/tree/master/devices/legion_go/acpi-N3CN35WW
+Fan Method: no (Fan_Get_Table has another output: SensorTable[] is 10, 20, ... 100), Fan Test: no, Full Speed: yes
+
+  fan 1             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 2             1400 1700 1900 2500 2700 2900 3100 3500 4500 5200
+  fan 1, sensor 4     60   70   73   77   79   82   85   92   97  100
+  fan 2, sensor 5     48   60   66   70   74   77   81   85   89  100
+  fan 1, sensor 1     42   63   74   76   78   80   90   95  105  120
+  RPM entries in Capability Data 00: fan 1, fan 2
+  Fan Test limits: none
 
 ========================================================================
 N3CN39WW, Legion Go 83E1
